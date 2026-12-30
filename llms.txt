@@ -9,6 +9,7 @@
 - [Business Central support](https://corbixconsulting.com/services/business-central-support/): fixes, update testing, improvements and training; first month after go-live is free
 - [Business Central licensing](https://corbixconsulting.com/services/business-central-licensing/): licenses through Corbix as a Microsoft CSP partner, with free licensing support
 - [AI agents and automation](https://corbixconsulting.com/services/business-central-ai-automation/)
+- [Business Central integrations](https://corbixconsulting.com/services/business-central-integrations/): connecting CRM, Shopify, banks, shipping and EDI to Dynamics 365 Business Central
 - [Custom reports](https://corbixconsulting.com/services/business-central-custom-reports/)
 - [Check modification](https://corbixconsulting.com/services/business-central-check-modification/)
 - [EFT and ACH payments](https://corbixconsulting.com/services/business-central-eft-ach-payments/)
