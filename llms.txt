@@ -1,0 +1,40 @@
+# Corbix Consulting
+
+> Corbix Consulting (GBC Global LLC, Atlanta, Georgia) is a certified Microsoft Solutions Partner for Microsoft Dynamics 365 Business Central. Corbix implements, migrates to, integrates, customizes and supports Business Central ERP for small and mid-sized businesses across the United States, including Copilot and AI agents. Pricing is personalized for each business; Microsoft's own license list prices are shown on the site.
+
+## Services
+- [Business Central implementation](https://corbixconsulting.com/services/business-central-implementation/): cloud and on-premises ERP implementation
+- [Cloud implementation](https://corbixconsulting.com/services/business-central-implementation/cloud/)
+- [On-premises implementation](https://corbixconsulting.com/services/business-central-implementation/on-premises/)
+- [Business Central support](https://corbixconsulting.com/services/business-central-support/): fixes, update testing, improvements and training; first month after go-live is free
+- [Business Central licensing](https://corbixconsulting.com/services/business-central-licensing/): licenses through Corbix as a Microsoft CSP partner, with free licensing support
+- [AI agents and automation](https://corbixconsulting.com/services/business-central-ai-automation/)
+- [Custom reports](https://corbixconsulting.com/services/business-central-custom-reports/)
+- [Check modification](https://corbixconsulting.com/services/business-central-check-modification/)
+- [EFT and ACH payments](https://corbixconsulting.com/services/business-central-eft-ach-payments/)
+
+## Free services
+- [Free Business Central health check](https://corbixconsulting.com/services/business-central-health-check/)
+- [Free migration readiness review](https://corbixconsulting.com/services/business-central-migration-review/)
+- [Free Business Central training](https://corbixconsulting.com/services/business-central-training/)
+
+## Migrations to Business Central
+- [Dynamics GP](https://corbixconsulting.com/services/dynamics-gp-to-business-central-migration/)
+- [Dynamics NAV](https://corbixconsulting.com/services/dynamics-nav-to-business-central-upgrade/)
+- [Dynamics SL](https://corbixconsulting.com/services/dynamics-sl-to-business-central-migration/)
+- [QuickBooks](https://corbixconsulting.com/services/quickbooks-to-business-central-migration/)
+- [Sage](https://corbixconsulting.com/services/sage-to-business-central-migration/)
+
+## Pricing
+- [Pricing overview](https://corbixconsulting.com/pricing/)
+- [Implementation timeline calculator](https://corbixconsulting.com/pricing/implementation/)
+- [License cost calculator](https://corbixconsulting.com/pricing/licenses/)
+
+## Industries
+- [All industries](https://corbixconsulting.com/industries/)
+
+## Company
+- [About Corbix](https://corbixconsulting.com/about/)
+- [Why choose Corbix](https://corbixconsulting.com/why-choose-us/)
+- [Careers](https://corbixconsulting.com/careers/)
+- [Contact](https://corbixconsulting.com/contact/)
